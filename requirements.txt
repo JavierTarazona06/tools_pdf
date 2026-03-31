@@ -1,0 +1,15 @@
+PyPDF2>=3.0.0
+pikepdf>=10.5.0
+reportlab>=4.0.0
+
+# `split_pdf` prefers `pikepdf` for PDF repair and can also fall back to the
+# external `qpdf` CLI if it is installed and available in PATH.
+#
+# `reveal_pdf/reveal_covered_pdfs.py` only uses the Python standard library.
+# Install the external `mutool` CLI separately and make sure it is available in PATH.
+#
+# `pptx_pdf` needs a real presentation renderer to create slide PDFs. Install
+# LibreOffice (`soffice`) for the open-source backend, or use Windows
+# PowerPoint with PowerShell access for the PowerPoint backend. The optional
+# `--notes append` mode also uses `reportlab` to add the extracted notes below
+# each slide page.

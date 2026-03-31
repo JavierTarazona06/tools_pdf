@@ -1,0 +1,53 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+site/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tool caches and test output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Editor and OS noise
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+
+# Local tool metadata
+.codex
+
+# Generated PDFs and directories from this project
+*_unlockedM.pdf
+*_descubierto.pdf
+*_visible.pdf
+*_notes.pdf
+*_notes_pages.pdf
+*_split/
+
+# Common temporary/output files created while working with PDFs/PPTX
+~$*.pptx
+~$*.pptm
+*.tmp
